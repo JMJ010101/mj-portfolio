@@ -56,7 +56,7 @@ export default function TitleScreen() {
         <p className="mt-3 font-pixel text-xl font-semibold tracking-[2px] text-gold [text-shadow:3px_3px_0_#1b1530] md:text-[32px]">
           {profile.role}
         </p>
-        <p className="mt-4 max-w-[640px] text-base leading-relaxed text-cream [word-break:keep-all] [text-shadow:2px_2px_0_#1b1530] md:text-xl">
+        <p className="mt-4 max-w-[720px] text-lg leading-relaxed text-cream [word-break:keep-all] [text-shadow:2px_2px_0_#1b1530] md:text-2xl">
           {profile.intro}
         </p>
         <ul aria-label="주력 기술" className="mt-5 flex flex-wrap justify-center gap-3 md:gap-4">

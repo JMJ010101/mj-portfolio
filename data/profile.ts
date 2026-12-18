@@ -3,8 +3,7 @@ export const profile = {
   nameEn: 'JEONG MINJOO',
   role: 'FRONTEND DEVELOPER (+AI)',
   roleKo: '프론트엔드 개발자 (+AI)',
-  // 초안 문구 — 원하는 문장으로 바꿔 주세요
-  intro: 'Next.js와 TypeScript로 화면을 만들고, AI로 아이디어를 기능으로 바꾸는 프론트엔드 개발자',
+  intro: 'AI 기능을 사용자가 쉽게 쓰는 화면으로 풀어내는 프론트엔드 개발자',
   github: 'https://github.com/JMJ010101',
   mainSkills: ['TypeScript', 'JavaScript', 'React', 'Next.js'],
 
