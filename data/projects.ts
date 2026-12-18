@@ -25,9 +25,7 @@ export interface ProjectDetail {
   features: { icon: FeatureIcon; title: string; desc: string }[];
   bosses: { title: string; problem: string; cause: string; solution: string; result: string }[];
   rewards: { label: string; value: string }[];
-  links: { github?: string; demo?: string };
-  screenshots: { label: string; caption: string; src?: string }[];
-}
+  links: { github?: string; demo?: string };}
 
 export interface Project {
   slug: string;
@@ -96,13 +94,7 @@ export const projects: Project[] = [
         { label: 'AI 협업', value: 'Claude Code와 함께 설계 원칙을 정하고, 바이브코딩 방식으로 개발했습니다.' },
         { label: '다음 목표', value: '[다음에 개선하고 싶은 점]' },
       ],
-      links: { github: 'https://github.com/JMJ010101/baljaguk', demo: 'https://baljaguk-dusky.vercel.app' },
-      screenshots: [
-        { label: '메인 화면', caption: '메인 화면' },
-        { label: '지도 · 시설 목록', caption: '지도에서 동반 가능 시설 보기' },
-        { label: 'AI 기능 화면', caption: '[AI 기능 화면 설명]' },
-      ],
-    },
+      links: { github: 'https://github.com/JMJ010101/baljaguk', demo: 'https://baljaguk-dusky.vercel.app' },    },
   },
   {
     slug: 'feelm',
@@ -144,13 +136,7 @@ export const projects: Project[] = [
         { label: '배운 점', value: '[협업 · 기술적으로 배운 점]' },
         { label: '다음 목표', value: '[다음에 개선하고 싶은 점]' },
       ],
-      links: { github: 'https://github.com/think2output/feelm', demo: 'https://feelm-movie.vercel.app' },
-      screenshots: [
-        { label: '감정 입력 화면', caption: '한 줄 감정 입력' },
-        { label: '추천 결과 화면', caption: '추천된 영화 한 편' },
-        { label: '[화면 3]', caption: '[화면 설명]' },
-      ],
-    },
+      links: { github: 'https://github.com/think2output/feelm', demo: 'https://feelm-movie.vercel.app' },    },
   },
   {
     slug: 'snow-village',

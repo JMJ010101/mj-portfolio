@@ -168,26 +168,6 @@ export default async function StagePage({ params }: Props) {
         </aside>
       </div>
 
-      {/* 스크린샷 */}
-      <div className="mx-auto max-w-[1440px] px-4 pt-10 md:px-20">
-        <Section tag="SCREENSHOTS" title="스크린샷">
-          <div className="grid gap-6 p-1 md:grid-cols-3">
-            {d.screenshots.map((s) => (
-              <figure key={s.label} className="flex flex-col gap-2.5">
-                {s.src ? (
-                  <Pixel src={s.src} alt={s.caption} className="px-cell aspect-[16/10] w-full bg-lilac object-contain [image-rendering:auto]" />
-                ) : (
-                  <div className="px-cell flex aspect-[16/10] w-full items-center justify-center bg-lilac text-base text-line">{s.label}</div>
-                )}
-                <figcaption className="text-[15px] text-line">
-                  <Fill text={s.caption} />
-                </figcaption>
-              </figure>
-            ))}
-          </div>
-        </Section>
-      </div>
-
       <div className="flex justify-center px-4 pb-16 pt-10">
         <Link href="/map" className="px-btn inline-flex items-center gap-3 px-[30px] pb-[18px] pt-3.5 font-title text-2xl no-underline">
           ◀ 월드맵으로 돌아가기
