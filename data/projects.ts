@@ -137,7 +137,7 @@ export const projects: Project[] = [
       ],
       stack: [
         { group: 'FRONTEND', items: ['Next.js', 'TypeScript'] },
-        { group: 'AI', items: ['AI 추천', '[사용한 AI 모델 · API]'] },
+        { group: 'AI', items: ['AI 추천', 'OpenAI API / gpt-6-luna'] },
       ],
       features: [
         { icon: 'heart', title: '한 줄 감정 입력', desc: '지금 기분을 한 줄로 적으면 그 마음을 읽어 냅니다.' },
